@@ -355,5 +355,68 @@
     "date": "2026-11-08",
     "digest": "digests/2026-11-08.md",
     "topic": "frameworks"
+  },
+  {
+    "id": "2611.14581",
+    "title": "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "2611.14925",
+    "title": "ToolTurns: Benchmarking LLM Agents in Multi-Turn Dialogue",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2611.16174",
+    "title": "JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.12125",
+    "title": "CARE-PO: Controllable Tool-Call Efficiency for LLM Agents",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.11330",
+    "title": "When Credit Turns Against Tools: Transition-Aware Credit Assignment in Agentic Reinforcement Learning",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.11266",
+    "title": "ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.12587",
+    "title": "AgentOPSD: Turn-Level Credit Assignment via Recursive Belief Revision",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.10096",
+    "title": "Coordinated Mixed-Precision KV Cache Quantization for Efficient LLM-based Multi-agent Systems",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "https://github.com/huggingface/trl/releases/tag/v1.18.0",
+    "title": "TRL v1.18.0",
+    "date": "2026-11-15",
+    "digest": "digests/2026-11-15.md",
+    "topic": "frameworks"
   }
 ]
