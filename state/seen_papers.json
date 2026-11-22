@@ -418,5 +418,89 @@
     "date": "2026-11-15",
     "digest": "digests/2026-11-15.md",
     "topic": "frameworks"
+  },
+  {
+    "id": "2611.13135",
+    "title": "Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.19244",
+    "title": "Agentic On-Policy Distillation Implicitly Reshapes LLMs' ReAct Patterns",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.22262",
+    "title": "OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.19123",
+    "title": "Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2611.21020",
+    "title": "SWE-OPD: On-Policy Distillation for Agentic Coding",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.17534",
+    "title": "I2C-GRPO: Insight Importance Checklist for Reinforcement Learning in a Multi-Agent DDoS Alert Triage Workflow",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.20565",
+    "title": "Memory-Efficient Speculative Decoding with Quantized Draft KV Cache",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "2611.26077",
+    "title": "Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "title": "vLLM v0.34.0",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "frameworks"
+  },
+  {
+    "id": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0",
+    "title": "llama.cpp v1.0.0",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "frameworks"
+  },
+  {
+    "id": "https://github.com/huggingface/trl/releases/tag/v1.18.1",
+    "title": "TRL v1.18.1",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "frameworks"
+  },
+  {
+    "id": "https://github.com/huggingface/trl/releases/tag/v1.18.2",
+    "title": "TRL v1.18.2",
+    "date": "2026-11-22",
+    "digest": "digests/2026-11-22.md",
+    "topic": "frameworks"
   }
 ]
