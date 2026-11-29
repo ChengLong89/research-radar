@@ -502,5 +502,61 @@
     "date": "2026-11-22",
     "digest": "digests/2026-11-22.md",
     "topic": "frameworks"
+  },
+  {
+    "id": "2611.34756",
+    "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.13410",
+    "title": "SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "2611.12799",
+    "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2611.21053",
+    "title": "System 1 agents: a method for local, reliable and fast agentic AI",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2611.13183",
+    "title": "AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.23388",
+    "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "2611.30742",
+    "title": "Transport-Safe Evaluation of LLM Agents: Trajectory-Dependent Judge Error and Anytime-Valid Auditing",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "2611.25588",
+    "title": "Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges",
+    "date": "2026-11-29",
+    "digest": "digests/2026-11-29.md",
+    "topic": "evaluation"
   }
 ]
