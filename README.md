@@ -25,6 +25,7 @@ All content is drawn from public sources only (arXiv, Hugging Face, lab blogs, G
 ## Index
 
 <!-- INDEX:START -->
+- [2026-12-06](digests/2026-12-06.md) — ReAgent 用开源教师 + QLoRA 闭环修复工具调用智能体：τ²-bench 上 32B 开放模型从 14.5% 升到 60.0%，逼近 GPT-4.1
 - [2026-11-29](digests/2026-11-29.md) — CARE-OPD 让长程智能体的在线蒸馏省一半算力：SWE-bench Verified 达 59.5%，训练时长与环境交互各减约 45%
 - [2026-11-22](digests/2026-11-22.md) — 多轮在线蒸馏要挑“对得上”的成功轨迹：按动作序列对齐选参考，τ³-bench 航空域 Pass^4 提升约 12 个点
 - [2026-11-15](digests/2026-11-15.md) — τ²-bench 上 LLM 评审与原生打分仅 56% 一致，无模型的“提交边界”检查抓住全部 11 次越权写入

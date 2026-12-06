@@ -558,5 +558,68 @@
     "date": "2026-11-29",
     "digest": "digests/2026-11-29.md",
     "topic": "evaluation"
+  },
+  {
+    "id": "2612.02795",
+    "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2612.01881",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2612.00078",
+    "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.00909",
+    "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "2612.04609",
+    "title": "The Agent Amendments: Repairing exams for trustworthy evaluation",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "2612.03696",
+    "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.18656",
+    "title": "ECOD: Experience-Calibrated On-Policy Distillation for Multi-Turn Agents",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.01942",
+    "title": "KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "https://vllm.ai/blog#semantic-router-v0.5",
+    "title": "vLLM Semantic Router v0.5 Ariadne",
+    "date": "2026-12-06",
+    "digest": "digests/2026-12-06.md",
+    "topic": "frameworks"
   }
 ]
