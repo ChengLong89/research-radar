@@ -25,6 +25,7 @@ All content is drawn from public sources only (arXiv, Hugging Face, lab blogs, G
 ## Index
 
 <!-- INDEX:START -->
+- [2026-12-13](digests/2026-12-13.md) — 微软 OPHD 离策略“后见蒸馏”：Qwen3-8B 在 τ²-bench 工具调用上比 GRPO 高 8.5 个点，步时仅多约 15%
 - [2026-12-06](digests/2026-12-06.md) — ReAgent 用开源教师 + QLoRA 闭环修复工具调用智能体：τ²-bench 上 32B 开放模型从 14.5% 升到 60.0%，逼近 GPT-4.1
 - [2026-11-29](digests/2026-11-29.md) — CARE-OPD 让长程智能体的在线蒸馏省一半算力：SWE-bench Verified 达 59.5%，训练时长与环境交互各减约 45%
 - [2026-11-22](digests/2026-11-22.md) — 多轮在线蒸馏要挑“对得上”的成功轨迹：按动作序列对齐选参考，τ³-bench 航空域 Pass^4 提升约 12 个点

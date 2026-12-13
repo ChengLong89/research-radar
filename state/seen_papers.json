@@ -621,5 +621,82 @@
     "date": "2026-12-06",
     "digest": "digests/2026-12-06.md",
     "topic": "frameworks"
+  },
+  {
+    "id": "2612.08251",
+    "title": "Off-Policy Hindsight Distillation",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2612.15536",
+    "title": "Scaling Enterprise Cloud Agents to Thousands of APIs: An Empirical Study of Agent Architecture and MCP Tool Boundaries",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2612.13675",
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.12320",
+    "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.40555",
+    "title": "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2611.38972",
+    "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2612.11523",
+    "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "title": "vLLM v0.35.0",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "frameworks"
+  },
+  {
+    "id": "https://github.com/huggingface/trl/releases/tag/v1.20.0",
+    "title": "TRL v1.20.0",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "frameworks"
+  },
+  {
+    "id": "https://github.com/volcengine/verl/releases/tag/v0.10.0",
+    "title": "verl v0.10.0",
+    "date": "2026-12-13",
+    "digest": "digests/2026-12-13.md",
+    "topic": "frameworks"
   }
 ]
