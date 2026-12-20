@@ -698,5 +698,68 @@
     "date": "2026-12-13",
     "digest": "digests/2026-12-13.md",
     "topic": "frameworks"
+  },
+  {
+    "id": "2612.29131",
+    "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.23508",
+    "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.23753",
+    "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "enterprise_agents"
+  },
+  {
+    "id": "2612.10360",
+    "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "quantization_inference"
+  },
+  {
+    "id": "2612.09011",
+    "title": "Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "agent_finetuning"
+  },
+  {
+    "id": "2612.28044",
+    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "2612.15508",
+    "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "tool_calling"
+  },
+  {
+    "id": "2612.22475",
+    "title": "Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "evaluation"
+  },
+  {
+    "id": "https://pypi.org/project/llmcompressor/0.16.0/",
+    "title": "llm-compressor v0.16.0",
+    "date": "2026-12-20",
+    "digest": "digests/2026-12-20.md",
+    "topic": "frameworks"
   }
 ]
